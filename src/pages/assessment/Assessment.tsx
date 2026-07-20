@@ -14,7 +14,7 @@ import { supabase } from "../../lib/supabase";
 import type { AnyQuestion } from "../../types/assessment.type";
 import { assessmentSections } from "../../data/assessmentData";
 import AssessmentStart from "./AssessmentStart";
-import logo from "../../assets/logo.png";
+//import logo from "../../assets/logo.png";
 import {
   collegeLayerOneSections,
   collegeLayerTwoQuestions,
